@@ -1,0 +1,33 @@
+header {
+background-color: coral;
+margin-left: auto;
+display: flex;
+align-items: baseline;
+padding: auto;
+}
+
+nav {
+    color: chartreuse;
+    margin-left: auto;
+}
+
+
+h1 {
+    color: aqua;
+}
+
+body {
+align-items: center;
+}
+
+h4 {
+    color: black;
+}
+
+.Tabla{
+    border-collapse: collapse;
+    width: 100%;
+    border: solid;
+    inline-size: none;
+}
+
